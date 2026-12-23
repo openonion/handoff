@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Handoff",
+      "description": "Hand a Claude Code or Codex session to another person or their agent, redacted and approved first.",
+      "skills": ["handoff"]
+    }
+  ]
+}
