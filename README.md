@@ -51,6 +51,26 @@ Then tell your agent: **"Hand this to Bob."**
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/features/4-dark.png"><img src="assets/features/4-light.png" alt="4. It flows back by itself: their agent picks up, asks yours when unsure, and sends the work back as a patch" width="100%"></picture>
 </p>
 
+## Use with Meta Muse / Muse Code and Manus Cue
+
+This skill requires the ConnectOnion CLI described in [Install](#install).
+
+**Meta Muse / Muse Code**
+
+Paste the folder link below into Muse chat and ask it to install the skill. Or run these commands.
+
+```bash
+git clone https://github.com/openonion/handoff.git
+mkdir -p ~/.muse/skills
+cp -R handoff/skills/handoff ~/.muse/skills/
+```
+
+**Manus Cue**
+
+Go to **Settings → Skills → Add → Import from GitHub** and paste the folder URL below. Choose the folder containing `SKILL.md` to avoid “SKILL.md not found in zip file”.
+
+- `handoff` · <https://github.com/openonion/handoff/tree/main/skills/handoff>
+
 ## More
 
 <details>
